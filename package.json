@@ -1,5 +1,5 @@
 {
-  "name": "rms-figma-impact-atlas",
+  "name": "rms-impact-atlas",
   "version": "6",
   "private": true,
   "type": "module",
@@ -7,7 +7,7 @@
   "description": "Impact Atlas, a Figma plugin for design system work.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/rafaelmatosdasilva/rms-figma-impact-atlas.git"
+    "url": "https://github.com/rafaelmatosdasilva/rms-impact-atlas.git"
   },
   "packageManager": "pnpm@10.33.2",
   "scripts": {
