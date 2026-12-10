@@ -34,6 +34,27 @@
       "args": [
         3
       ]
+    },
+    "picture": {
+      "then": [
+        {
+          "after": "init-data",
+          "call": "triggerCanvasScan",
+          "args": [
+            3
+          ]
+        },
+        {
+          "click": ".var-item[data-id=\"VariableID:789:16801\"]"
+        },
+        {
+          "click": "#gcol-2 .graph-node:not(.more)"
+        },
+        {
+          "scroll": ".var-item[data-id=\"VariableID:789:16801\"] + .var-item",
+          "block": "center"
+        }
+      ]
     }
   }
 }
